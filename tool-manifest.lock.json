@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "tools": {
+    "get_ticket": "sha256:7e3c7ca65620a13a5c8c3a1397ff6476fb135fa5778a61633297b033a5f9064a",
+    "search_tickets": "sha256:a7bffacdbc6a2f15e6b7af4da9cc437b1eaea408a4fedbfcc12ce276d1ccb64d"
+  }
+}
