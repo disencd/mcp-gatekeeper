@@ -3,6 +3,8 @@ name = "mcp-gatekeeper"
 version = "0.1.0"
 description = "Production-hardened MCP server template: OAuth 2.1 audience binding, no token passthrough, confused-deputy defenses, pinned least-privilege tools."
 requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = [
     "mcp>=2.4,<3",
     "pyjwt[crypto]>=2.10",

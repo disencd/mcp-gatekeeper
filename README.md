@@ -192,3 +192,7 @@ Some checklist items are properties of the AS, not the resource server. Configur
 - **Opaque tokens**: add an RFC 7662 introspection verifier alongside `JWTTokenVerifier` if your IdP doesn't issue JWTs.
 - **TLS termination** belongs at your gateway, as does any rate limit shared across replicas.
 - **CI**: `tests/test_4_tool_hardening.py::test_committed_manifest_matches_code` fails if tools change without a lockfile update.
+
+## License
+
+[MIT](LICENSE)
